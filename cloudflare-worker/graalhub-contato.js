@@ -1,8 +1,8 @@
 // Worker "graalhub-contato" — recebe o formulário do site (POST /api/contato)
-// e envia por e-mail para contato@graalhub.com via Cloudflare Email Service.
-// Binding necessário: send_email com nome EMAIL (destino: contato@graalhub.com).
+// e envia por e-mail para joao@graalhub.com via Cloudflare Email Service.
+// Binding necessário: send_email com nome EMAIL (destino: joao@graalhub.com).
 
-const DESTINO = "contato@graalhub.com";
+const DESTINO = "joao@graalhub.com";
 const REMETENTE = { email: "site@graalhub.com", name: "Site GRAAL.hub" };
 const ORIGENS = /^https:\/\/((www\.)?graalhub\.com|([a-z0-9-]+\.)?graalhub-site\.pages\.dev)$/;
 
